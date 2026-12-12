@@ -30,3 +30,5 @@
 [CLEAR]
 [PAINT] фигур: 0  AA: false
 ```
+
+122
