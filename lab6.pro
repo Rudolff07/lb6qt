@@ -5,3 +5,5 @@ TARGET = lab6
 SOURCES += main.cpp
 HEADERS += drawingcanvas.h shape.h
 SOURCES += drawingcanvas.cpp
+HEADERS += mainwindow.h
+SOURCES += mainwindow.cpp
